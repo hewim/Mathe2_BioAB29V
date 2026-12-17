@@ -1,7 +1,7 @@
 
 # ==================================================
 # 
-# Projekt: analytiQC
+# Projekt: Math2_BioAB29V
 # Script: 00100_run_pip.R
 #
 # Zweck:

@@ -1,0 +1,19 @@
+{
+  "hash": "3b93c4bf0efe688290b2dc76692092b2",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Aufgabe A\"\nlang: de\n---\n\n\n\nDer Datensatz **experiment_1a** beinhaltet **10** korrespondierende Merkmals- und Signalgrößen in den Einheiten **mg/L** und **E**.\n\n## Mittelwert\n\nDer arithmetische Mittelwert (oft auch \"arithmetisches Mittel\" oder nur \"Mittelwert\" genannt) der Stichprobe ist der bekannteste Lageparameter und Schätzer für µ, den Mittelwert der Grundgesamtheit. Er wird gebildet, indem man alle Ausprägungen aufsummiert und durch die Gesamtzahl von Ausprägungen teilt.\n\n- Ein Vorteil des Mittelwerts ist, dass er sensitiv hinsichtlich jedes einzelnen Werts ist.\n- Das bedeutet, dass wenn sich ein Wert ändert, sich auch der Mittelwert ändert.\n- Aufgrund dieser Eigenschaft ist der Mittelwert ein guter Schätzer des Zentrums einer Verteilung.\n- Dadurch, dass der Mittelwert sehr sensitiv hinsichtlich jeden Werts ist, kann er auch stark beeinflusst werden durch Ausreißer.\n\nFür die Beobachtungen $x_1,x_2, \\ldots, x_n$ sieht das arithmetische Mittel $\\bar{x}$ folgendermaßen aus:\n\n::: callout-note\n## Formel\n\n$$\n\\bar{x}=\\frac{1}{n}\\cdot\\sum_{i=1}^{n} x_{i}\n$$ {#eq-mittelwert}\n:::\n\n### Was bedeutet die Formel?\n\n- $x_i$ ist die $i$-te Messgröße ($x_1$ ist der erste, $x_2$ der zweite, usw.),\n- $\\sum_{i=1}^{n} x_{i}$ bedeutet, dass alle Messgrößen von $x_1$ bis $x_n$ aufsummiert werden müssen,\n- $n$ ist die Anzahl der Beobachtungen; die Multiplikation mit dem Kehrwert $\\frac{1}{n}$ bedeutet, dass die Summe durch die Anzahl der Beobachtungen geteilt werden muss.\n\n::: callout-tip\nUm die Anhäufung von Rundungsfehlern zu vermeiden, gibt man den Mittelwert gegenüber den Einzelwerten mit einer zusätzlichen Stelle an.\n:::\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {
+      "include-in-header": [
+        "<link href=\"Aufgabe_A_files/libs/pagedtable-1.1/css/pagedtable.css\" rel=\"stylesheet\" />\n<script src=\"Aufgabe_A_files/libs/pagedtable-1.1/js/pagedtable.js\"></script>\n"
+      ]
+    },
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

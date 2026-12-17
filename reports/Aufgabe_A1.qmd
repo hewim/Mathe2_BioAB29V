@@ -1,0 +1,51 @@
+---
+title: "Aufgabe A1"
+lang: de
+
+params:
+  datei: "data/processed/ergebnisse.rds"
+---
+
+```{r}
+#| label: Berechnung
+#| include: false
+
+ergebnisse <- readRDS(params$datei)
+
+
+```
+
+Der Datensatz **`r ergebnisse$datafile`** beinhaltet **`r nrow(ergebnisse$dataset)`** korrespondierende Merkmals- und Signalgrößen in den Einheiten **`r ergebnisse$xEinheit`** und **`r ergebnisse$yEinheit`**.
+
+Der Datensatz zur Kontrolle
+
+`r knitr::kable(t(ergebnisse$dataset), digits = 2)`
+
+## Mittelwert
+
+Der arithmetische Mittelwert (oft auch "arithmetisches Mittel" oder nur "Mittelwert" genannt) der Stichprobe ist der bekannteste Lageparameter und Schätzer für µ, den Mittelwert der Grundgesamtheit. Er wird gebildet, indem man alle Ausprägungen aufsummiert und durch die Gesamtzahl von Ausprägungen teilt.
+
+- Ein Vorteil des Mittelwerts ist, dass er sensitiv hinsichtlich jedes einzelnen Werts ist.
+- Das bedeutet, dass wenn sich ein Wert ändert, sich auch der Mittelwert ändert.
+- Aufgrund dieser Eigenschaft ist der Mittelwert ein guter Schätzer des Zentrums einer Verteilung.
+- Dadurch, dass der Mittelwert sehr sensitiv hinsichtlich jeden Werts ist, kann er auch stark beeinflusst werden durch Ausreißer.
+
+Für die Beobachtungen $x_1,x_2, \ldots, x_n$ sieht das arithmetische Mittel $\bar{x}$ folgendermaßen aus:
+
+::: callout-note
+## Formel
+
+$$
+\bar{x}=\frac{1}{n}\cdot\sum_{i=1}^{n} x_{i}
+$$ {#eq-mittelwert}
+:::
+
+### Was bedeutet die Formel?
+
+- $x_i$ ist die $i$-te Messgröße ($x_1$ ist der erste, $x_2$ der zweite, usw.),
+- $\sum_{i=1}^{n} x_{i}$ bedeutet, dass alle Messgrößen von $x_1$ bis $x_n$ aufsummiert werden müssen,
+- $n$ ist die Anzahl der Beobachtungen; die Multiplikation mit dem Kehrwert $\frac{1}{n}$ bedeutet, dass die Summe durch die Anzahl der Beobachtungen geteilt werden muss.
+
+::: callout-tip
+Um die Anhäufung von Rundungsfehlern zu vermeiden, gibt man den Mittelwert gegenüber den Einzelwerten mit einer zusätzlichen Stelle an.
+:::

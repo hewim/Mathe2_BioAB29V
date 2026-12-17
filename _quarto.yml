@@ -1,4 +1,29 @@
-_quarto.yaml
 project:
-  out-dir: outputs
+  type: default
+  output-dir: outputs
+  execute-dir: project
+  render:
+    - "*.qmd"
+    - "!README.qmd"
+
+format:
+  html:
+    css: style.css
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: true
+    code-tools: false
+    df-print: paged
+
+execute:
+  echo: true
+  warning: false
+  message: false
+  freeze: auto
+
+lang: de
+
+date-format: "DD.MM.YYYY"
   

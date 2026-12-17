@@ -1,0 +1,19 @@
+{
+  "hash": "a0a5ef4028aa4fb6e3546008af2e32ca",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Mathematik II - Kalibrierungsanalyse\"\nformat: html\n\nparams:\n  results: null\n---\n\n# Kalibrierungsanalyse\n\n\n::: {.cell}\n\n```{.r .cell-code}\n# Ergebnisse übernehmen\nresults <- params$results\n\n# Einzelne Werte\ndata <- results$data\nslope <- results$slope\nintercept <- results$intercept\nr_squared <- results$r_squared\n```\n:::\n\n\n## Kalibrierungsdaten\n\n\n::: {.cell}\n\n```{.r .cell-code}\nknitr::kable(data)\n```\n\n::: {.cell-output-display}\n\n\n<table class=\"kable_wrapper\">\n<tbody>\n  <tr>\n   <td> \n\n|  x|\n|--:|\n|  0|\n|  1|\n|  2|\n|  3|\n|  4|\n|  5|\n\n </td>\n   <td> \n\n|    x|\n|----:|\n|  0.1|\n|  2.2|\n|  4.1|\n|  6.3|\n|  8.2|\n| 10.1|\n\n </td>\n  </tr>\n</tbody>\n</table>\n\n\n:::\n:::\n\n\n## Regressionsanalyse\n\nDie Steigung beträgt 2.0057.\n\nDer Achsenabschnitt beträgt 0.1524.\n\nDas Bestimmtheitsmaß R² beträgt 0.9995.\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {
+      "include-in-header": [
+        "<link href=\"TEST_files/libs/pagedtable-1.1/css/pagedtable.css\" rel=\"stylesheet\" />\n<script src=\"TEST_files/libs/pagedtable-1.1/js/pagedtable.js\"></script>\n"
+      ]
+    },
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
